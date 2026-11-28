@@ -1,0 +1,13 @@
+{
+  "name": "agentmemory-inspector",
+  "version": "1.0.0",
+  "description": "Look inside your agent's memory.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
